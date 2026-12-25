@@ -4,6 +4,8 @@
 
 # RaliRegra
 
+[Conheça a página de apresentação](https://augustogith.github.io/raliregra-app/).
+
 **Entenda as regras do vôlei de praia vendo o lance acontecer.**
 
 O RaliRegra reúne explicações de regras, diagramas e animações em 3D para ajudar você a entender o que acontece em quadra. Compare duas variações de uma jogada e veja o que muda na decisão.
