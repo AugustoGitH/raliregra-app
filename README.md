@@ -6,7 +6,7 @@
 
 RaliRegra é uma aplicação web de consulta e estudo das regras do vôlei de praia, com explicações, diagramas e lances interativos em 3D. A ideia é transformar dúvidas de quadra em situações que você pode explorar, comparar e entender no seu ritmo.
 
-[Conheça a página de apresentação](https://augustogith.github.io/raliregra-app/).
+[Acesse a versão beta do RaliRegra](https://augustogith.github.io/raliregra-app/).
 
 <p align="center">
   <a href="https://github.com/AugustoGitH/raliregra-app#start-of-content"><img src="media/star-raliregra.svg" width="820" alt="Augusto Westphal convida você a dar uma estrela ao RaliRegra no GitHub." /></a>
@@ -34,4 +34,4 @@ O RaliRegra é uma aplicação web em desenvolvimento, com conteúdo em portugu�
 
 Este é o repositório público de apresentação do produto. O código da aplicação é mantido em um repositório privado.
 
-As imagens são capturas da prévia atual do RaliRegra. O acesso à aplicação está em preparação.
+As imagens são capturas da prévia atual do RaliRegra. A versão beta está disponível; novos lances serão adicionados progressivamente.
