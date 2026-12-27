@@ -35,3 +35,9 @@ O RaliRegra é uma aplicação web em desenvolvimento, com conteúdo em portugu�
 Este é o repositório público de apresentação do produto. O código da aplicação é mantido em um repositório privado.
 
 As imagens são capturas da prévia atual do RaliRegra. A versão beta está disponível; novos lances serão adicionados progressivamente.
+
+## Licença e direitos autorais
+
+Copyright © 2026 AUGUSTO CAETANO WESTPHAL LTDA. Todos os direitos reservados sobre os materiais próprios do Rali Regra. O aplicativo beta é gratuito para uso, mas o projeto é proprietário, não open source. Consulte a [licença de uso](LICENSE).
+
+O Rali Regra é independente da FIVB. As regras do esporte, os documentos oficiais e os componentes de terceiros não estão abrangidos pela reivindicação de direitos sobre os materiais próprios do produto. Aplicam-se as respectivas licenças e os direitos dos titulares.
